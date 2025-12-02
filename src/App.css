@@ -1,0 +1,413 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bitcount+Grid+Single:wght@100..900&family=Kanchenjunga:wght@400;500;600;700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=National+Park:wght@200..800&family=Noto+Sans+Soyombo&family=Roboto:ital,wght@0,100..900;1,100..900&family=Science+Gothic:wght@100..900&family=Tagesschrift&display=swap');
+
+.lato-thin {
+  font-family: "Lato", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.lato-light {
+  font-family: "Lato", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.lato-regular {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.lato-bold {
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.lato-black {
+  font-family: "Lato", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.lato-thin-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 100;
+  font-style: italic;
+}
+
+.lato-light-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.lato-regular-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.lato-bold-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.lato-black-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 900;
+  font-style: italic;
+}
+
+
+
+
+.form-box .input-box{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 25px 0;
+}
+
+
+
+/* input style : */
+.input-box input{
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid #fff;
+    color: #fff;
+    transition: .5s;
+    font-weight: 400;
+    padding-right: 26px;
+}
+
+.input-box input:focus,
+.input-box input:valid{
+    border-bottom-color:#9e00fe;
+}
+
+
+
+/* label style :  */
+.input-box label {
+    position: absolute;
+    top: 50%;
+    left: 0 ;
+    transform: translateY(-50%);
+    font-size: 16px;
+    color: #fff;
+    pointer-events: none;
+    transition: 0.5s;
+}
+
+.input-box input:focus~label,
+.input-box input:valid~label{
+    top: -5px;
+    color:#9e00fe;
+}
+
+
+
+/* icons style :  */
+i {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 0 ;
+    transition: .5s;
+    color: #fff;
+}
+
+.input-box input:focus~i,
+.input-box input:valid~i{
+ color:#9e00fe;
+}
+
+
+
+/* button style : */
+.btn{
+    z-index: 1;
+}
+.btn::before {
+  content: '';
+  background: #fff;
+  top: -100%;
+  left: 0;
+  width: 100%;
+  height: 300%;
+  position: absolute;
+  background: linear-gradient(#081b29,#9e00fe, #081b29,#9e00fe);
+  z-index: -1;
+  transition: .5s;
+}
+
+.btn:hover::before{
+    top: 0;
+}
+
+
+
+/* animated background: */
+
+.bg-animate{
+    background: linear-gradient(45deg, #081b29,#9e00fe) ;
+    transform: rotate(10deg) skewY(40deg);
+    transform-origin: bottom right;
+    transition: 1.5s ease;
+}
+
+.bg-animate.active{
+    transform: rotate(0deg) skewY(0deg);
+    transition-delay: .5s ;
+}
+
+.bg-animate2{
+    background: #081b29 ;
+    transition: 1.1s;
+    transform: rotate(0) skewY(0);
+    transform-origin: bottom left;
+}
+
+.bg-animate2.active{
+    transform: rotate(-11deg) skewY(-41deg);
+    transition-delay: 1s ;
+}
+
+
+/* left side : */
+
+.wrapper .form-box.login .animation {
+    transform: translateX(0);
+    transition: .7s ease;
+}
+
+.wrapper.active .form-box.login .animation {
+    transform: translateX(-120%);
+    transition-delay: calc(.1s * var(--i));
+}
+
+
+/* right side : */
+.info-text.login .animation {
+    transform: translateX(0);
+    transition: .7s ease;
+} 
+
+.active .info-text.login .animation {
+    transform: translateX(120%);
+    transition-delay: calc(.1s * var(--i));
+}
+
+
+/* left side 2 : */
+
+.form-box.register .animation {
+    transform: translateX(120%);
+    transition: 1.5s ease;
+    
+    
+} 
+
+.form-box.register.active2 .animation {
+    transform: translateX(0);
+    transition-delay: calc(.1s * var(--i));
+}
+
+
+/* right side 2 : */
+
+.info-text2.login .animation {
+    transform: translateX(-120%);
+    transition: 1.7s ease;
+    
+} 
+
+.info-text2.login.active2 .animation {
+    transform: translateX(0);
+    transition-delay: calc(.1s * var(--i));
+}
+
+/* animation background : */
+
+
+
+
+.form-box .input-box{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 25px 0;
+}
+
+
+
+/* input style : */
+.input-box input{
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid #fff;
+    color: #fff;
+    transition: .5s;
+    font-weight: 400;
+    padding-right: 26px;
+}
+
+.input-box input:focus,
+.input-box input:valid{
+    border-bottom-color:#9e00fe;
+}
+
+
+
+/* label style :  */
+.input-box label {
+    position: absolute;
+    top: 50%;
+    left: 0 ;
+    transform: translateY(-50%);
+    font-size: 16px;
+    color: #fff;
+    pointer-events: none;
+    transition: 0.5s;
+}
+
+.input-box input:focus~label,
+.input-box input:valid~label{
+    top: -5px;
+    color:#9e00fe;
+}
+
+
+
+/* icons style :  */
+i {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 0 ;
+    transition: .5s;
+    color: #fff;
+}
+
+.input-box input:focus~i,
+.input-box input:valid~i{
+ color:#9e00fe;
+}
+
+
+
+/* button style : */
+.btn{
+    z-index: 1;
+}
+.btn::before {
+  content: '';
+  background: #fff;
+  top: -100%;
+  left: 0;
+  width: 100%;
+  height: 300%;
+  position: absolute;
+  background: linear-gradient(#081b29,#9e00fe, #081b29,#9e00fe);
+  z-index: -1;
+  transition: .5s;
+}
+
+.btn:hover::before{
+    top: 0;
+}
+
+
+
+/* animated background: */
+
+.bg-animate{
+    background: linear-gradient(45deg, #081b29,#9e00fe) ;
+    transform: rotate(10deg) skewY(40deg);
+    transform-origin: bottom right;
+    transition: 1.5s ease;
+}
+
+.bg-animate.active{
+    transform: rotate(0deg) skewY(0deg);
+    transition-delay: .5s ;
+}
+
+.bg-animate2{
+    background: #081b29 ;
+    transition: 1.1s;
+    transform: rotate(0) skewY(0);
+    transform-origin: bottom left;
+}
+
+.bg-animate2.active{
+    transform: rotate(-11deg) skewY(-41deg);
+    transition-delay: 1s ;
+}
+
+
+/* left side : */
+
+.wrapper .form-box.login .animation {
+    transform: translateX(0);
+    transition: .7s ease;
+}
+
+.wrapper.active .form-box.login .animation {
+    transform: translateX(-120%);
+    transition-delay: calc(.1s * var(--i));
+}
+
+
+/* right side : */
+.info-text.login .animation {
+    transform: translateX(0);
+    transition: .7s ease;
+} 
+
+.active .info-text.login .animation {
+    transform: translateX(120%);
+    transition-delay: calc(.1s * var(--i));
+}
+
+
+/* left side 2 : */
+
+.form-box.register .animation {
+    transform: translateX(120%);
+    transition: 1.5s ease;
+    
+    
+} 
+
+.form-box.register.active2 .animation {
+    transform: translateX(0);
+    transition-delay: calc(.1s * var(--i));
+}
+
+
+/* right side 2 : */
+
+.info-text2.login .animation {
+    transform: translateX(-120%);
+    transition: 1.7s ease;
+    
+} 
+
+.info-text2.login.active2 .animation {
+    transform: translateX(0);
+    transition-delay: calc(.1s * var(--i));
+}
+
+/* animation background : */
+
